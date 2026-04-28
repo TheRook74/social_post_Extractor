@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Social Post Extractor",
+  "version": "1.0",
+  "description": "Extracts the first 10 posts from Twitter/X or LinkedIn feeds.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*", "https://www.linkedin.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
